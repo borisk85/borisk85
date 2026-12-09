@@ -1,6 +1,6 @@
 ### Hi, I'm Boris
 
-**AI Engineer: Python backend + LLM.** Almaty, Kazakhstan. I build LLM agents with tool use, RAG pipelines and the FastAPI backends behind them, and ship them to production.
+**AI Engineer: Python backend, LLM agents and AI automation.** Almaty, Kazakhstan. I build LLM agents with tool use, Telegram bots, n8n and API integrations that automate business processes, RAG pipelines and the FastAPI backends behind them, and ship them to production.
 
 Open to **remote part-time contracts** and **full-time roles in Almaty**. UTC+5.
 
