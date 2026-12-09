@@ -1,6 +1,6 @@
 ### Hi, I'm Boris
 
-**AI Developer** in Almaty, Kazakhstan. I build Claude-powered agents, Telegram bots and n8n automations and take them to production: backend, frontend, billing, deployment.
+**AI Engineer: Python backend + LLM.** Almaty, Kazakhstan. I build LLM agents with tool use, RAG pipelines and the FastAPI backends behind them, and ship them to production.
 
 Open to **remote part-time contracts** and **full-time roles in Almaty**. UTC+5.
 
@@ -8,25 +8,25 @@ Open to **remote part-time contracts** and **full-time roles in Almaty**. UTC+5.
 
 ### Projects
 
-**[Velabot](https://velabot.io)** - SaaS platform for personal AI Telegram bots (closed source, live)
-Multi-tenant agent loop on Claude API. Modules: weather, reminders, web search, morning digest, currency/crypto/stocks, flight search, price alerts, image analysis, Google Workspace, Notion, image generation.
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Redis` `Claude API` `Clerk`
-
 **[Personal AI Assistant in Telegram](https://github.com/borisk85/tg-bot)** - Claude agent loop with 70+ tools
 Gmail, Calendar, Drive, Tasks, Notion, reminders, web search, image generation, voice input via Whisper, long-term memory.
 `Python 3.12` `Claude API` `Groq Whisper` `Redis` `Railway` `fal.ai`
 
-**[n8n workflows with Claude](https://github.com/borisk85/n8n-workflows)** - four importable workflows
-Telegram AI bot with memory, lead intake webhook with structured parsing, scheduled digest, error alerts.
-`n8n` `Claude API` `Telegram` `Webhooks`
+**[RAG Playground](https://github.com/borisk85/rag-playground)** - measured retrieval pipeline
+Structure-aware chunking, semantic and hybrid search, cross-encoder reranking, Hit@K evaluation.
+`Python` `Voyage AI` `ChromaDB` `Claude API`
+
+**[Velabot](https://velabot.io)** - SaaS platform for personal AI Telegram bots (closed source, live)
+Multi-tenant agent loop on Claude API behind a FastAPI backend. Modules: weather, reminders, web search, morning digest, currency/crypto/stocks prices, flight search, Google Workspace, Notion, images, videos and stickers.
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Redis` `Claude API` `Clerk`
 
 **[Duet](https://duetaiapp.com)** - AI sommelier app for iOS and Android - [code](https://github.com/borisk85/duet-app)
 Streaming Claude responses, three answer modes, subscription billing via RevenueCat.
 `Flutter` `Dart` `FastAPI` `Firebase Auth` `Claude API streaming`
 
-**[RAG Playground](https://github.com/borisk85/rag-playground)** - measured retrieval pipeline
-Structure-aware chunking, semantic and hybrid search, cross-encoder reranking, Hit@K evaluation.
-`Python` `Voyage AI` `ChromaDB` `Claude API`
+**[n8n workflows with Claude](https://github.com/borisk85/n8n-workflows)** - four importable workflows
+Telegram AI bot with memory, lead intake webhook with structured parsing, scheduled digest, error alerts.
+`n8n` `Claude API` `Telegram` `Webhooks`
 
 **[Vibecraft](https://vibecraft.kz)** - my AI development studio site - [code](https://github.com/borisk85/vibecraft)
 AI cost calculator, chat assistant, lead capture, blog.
@@ -38,9 +38,9 @@ More: [Pet to Human](https://github.com/borisk85/pet-to-human) (Higgsfield MCP a
 
 ### Stack
 
-**AI:** Claude API, function calling, agent loops, MCP, RAG, streaming, Groq Whisper
+**Backend:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Redis, Supabase
+**LLM:** Claude API, tool use / function calling, agent loops, MCP, RAG (Voyage AI, ChromaDB, reranking, Hit@K eval), streaming, Whisper
 **Automation:** n8n, Telegram Bot API, webhooks, Google Workspace APIs
-**Backend:** Python, FastAPI, PostgreSQL, Supabase, Redis, SQLAlchemy
 **Frontend and mobile:** Next.js, React, TypeScript, Tailwind CSS, Flutter
 **Infra:** Railway, Vercel, Docker, GitHub Actions
 **Auth and billing:** Clerk, Firebase Auth, Lemon Squeezy, RevenueCat
